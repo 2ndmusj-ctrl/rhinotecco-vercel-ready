@@ -1,7 +1,6 @@
 import solar1 from "@/assets/proj-solar-1.jpg";
 import solar2 from "@/assets/proj-solar-2.jpg";
 import road1 from "@/assets/proj-road-1.jpg";
-import road2 from "@/assets/proj-road-2.jpg";
 import road3 from "@/assets/proj-road-3.jpg";
 import road4 from "@/assets/proj-road-4.jpg";
 import build1 from "@/assets/proj-build-1.jpg";
@@ -12,6 +11,11 @@ import solarCam from "@/assets/proj-solar-camera.jpg";
 import aircon from "@/assets/proj-aircon.jpg";
 import fridge from "@/assets/proj-fridge.png";
 import rebar from "@/assets/hero-rebar.png";
+import trussArray from "@/assets/proj-rebar-truss-array.png";
+import lowboyTransport from "@/assets/proj-lowboy-equipment-transport.png";
+import wallCladding from "@/assets/proj-wall-cladding.png";
+import trussDelivery from "@/assets/proj-truss-delivery-site.jpg";
+import rebarColumnMeasure from "@/assets/proj-rebar-column-measure.png";
 
 export type Project = {
   slug: string;
@@ -25,6 +29,86 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    slug: "rebar-truss-fabrication",
+    title: "Rebar Truss Fabrication",
+    category: "Building Construction",
+    image: trussArray,
+    summary:
+      "Large-scale lattice rebar trusses fabricated and laid out on site ahead of installation — built to span and load specification.",
+    highlights: ["Lattice trusses", "On-site fabrication", "Span-rated reinforcement", "Quality-checked"],
+    scope: [
+      "Bar bending and truss assembly to drawings",
+      "Tying and spacer placement for structural integrity",
+      "Pre-installation inspection and sign-off",
+      "Staged laydown ready for lifting into position",
+    ],
+    location: "Zambia",
+  },
+  {
+    slug: "heavy-equipment-transport",
+    title: "Heavy Equipment Transport & Logistics",
+    category: "Logistics",
+    image: lowboyTransport,
+    summary:
+      "Lowboy trailer transport of heavy plant and machinery, coordinated for safe loading, hauling and site delivery.",
+    highlights: ["Lowboy transport", "Plant & machinery", "Load securing", "Site delivery"],
+    scope: [
+      "Route planning and load assessment",
+      "Secure chaining and load certification",
+      "Escorted transport to site",
+      "Safe offloading and positioning",
+    ],
+    location: "Zambia",
+  },
+  {
+    slug: "wall-cladding-installation",
+    title: "Wall Cladding Installation",
+    category: "Building Construction",
+    image: wallCladding,
+    summary:
+      "Insulated wall panel cladding fitted to a steel-framed structure by a fully PPE-equipped installation crew.",
+    highlights: ["Insulated panels", "Steel-frame fixing", "PPE-compliant crew", "Weatherproof finish"],
+    scope: [
+      "Panel measuring, cutting and fitting",
+      "Fixing to steel frame with sealed joints",
+      "Alignment and level checks throughout",
+      "Final weatherproofing and clean-up",
+    ],
+    location: "Zambia",
+  },
+  {
+    slug: "reinforcement-delivery-staging",
+    title: "Reinforcement Delivery & Site Staging",
+    category: "Building Construction",
+    image: trussDelivery,
+    summary:
+      "Fabricated reinforcement trusses delivered and staged on site, ready for sequencing into the structural works.",
+    highlights: ["Site delivery", "Material staging", "Sequenced handling", "Structural works ready"],
+    scope: [
+      "Coordinated delivery to site",
+      "Safe offloading and laydown",
+      "Staging in sequence with installation plan",
+      "Condition check prior to fixing",
+    ],
+    location: "Zambia",
+  },
+  {
+    slug: "column-reinforcement-setting-out",
+    title: "Column Reinforcement Setting-Out",
+    category: "Building Construction",
+    image: rebarColumnMeasure,
+    summary:
+      "Precision setting-out and measurement of column reinforcement cages prior to formwork and concrete pour.",
+    highlights: ["Precision measurement", "Column cages", "Pre-pour checks", "Supervised setting-out"],
+    scope: [
+      "Survey and level verification",
+      "Reinforcement cage alignment and measurement",
+      "Cross-check against structural drawings",
+      "Sign-off prior to formwork close-up",
+    ],
+    location: "Zambia",
+  },
   {
     slug: "off-grid-solar-installation",
     title: "Off-Grid Solar Installation",
@@ -70,22 +154,6 @@ export const projects: Project[] = [
       "Cut-to-fill, re-shaping and camber correction",
       "Side drain forming and shoulder clean-up",
       "Compaction pass and traffic re-opening",
-    ],
-    location: "Zambia",
-  },
-  {
-    slug: "gravel-road-construction",
-    title: "Gravel Road Construction",
-    category: "Road Construction",
-    image: road2,
-    summary:
-      "New gravel road carriageway formed, trimmed and compacted with side drains — executed by a fully PPE-equipped crew.",
-    highlights: ["Gravel carriageway", "Side drains", "Compaction", "PPE crew"],
-    scope: [
-      "Bulk earthworks and subgrade preparation",
-      "Gravel haul, spreading and grading",
-      "Vibratory compaction to specification",
-      "Daily HSE briefings and PPE compliance",
     ],
     location: "Zambia",
   },
