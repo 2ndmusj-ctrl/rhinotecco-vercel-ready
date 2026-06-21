@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Layout, PageHero } from "@/components/site/Layout";
-import { Phone, Mail, MapPin, MessageCircle, Building2, Clock } from "lucide-react";
+import { Phone, Mail, MapPin, MessageCircle, Clock } from "lucide-react";
 import { useState } from "react";
 
 export const Route = createFileRoute("/contact")({
@@ -150,20 +150,8 @@ function Contact() {
           </form>
         </div>
 
-        {/* Banking + registration ref */}
-        <div className="mt-12 grid gap-4 md:grid-cols-2">
-          <div className="rounded-xl border border-border bg-secondary p-6">
-            <Building2 className="h-5 w-5 text-primary" />
-            <h3 className="mt-2 font-display text-sm font-bold text-ink">Banking details</h3>
-            <dl className="mt-3 grid grid-cols-2 gap-y-1.5 text-[11px]">
-              <dt className="text-ink-soft">Bank</dt><dd className="text-ink">Access Bank Zambia</dd>
-              <dt className="text-ink-soft">Account</dt><dd className="text-ink">Rhinotec Construction Limited</dd>
-              <dt className="text-ink-soft">Kwacha No.</dt><dd className="text-ink">0040170000260</dd>
-              <dt className="text-ink-soft">Branch</dt><dd className="text-ink">Ndola · Code 004</dd>
-              <dt className="text-ink-soft">Swift</dt><dd className="text-ink">AZAMAZMLU</dd>
-              <dt className="text-ink-soft">Intermediary</dt><dd className="text-ink">Citi New York · CITIUS33</dd>
-            </dl>
-          </div>
+        {/* Registration ref */}
+        <div className="mt-12 grid gap-4">
           <div className="rounded-xl border border-border bg-secondary p-6">
             <h3 className="font-display text-sm font-bold text-ink">Registration references</h3>
             <dl className="mt-3 grid grid-cols-2 gap-y-1.5 text-[11px]">
